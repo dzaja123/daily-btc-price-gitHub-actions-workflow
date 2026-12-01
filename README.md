@@ -1,7 +1,7 @@
 # Bitcoin Price Updater
 
-### 🚨 **Current Bitcoin Price**: **💰 $60,010.00 USD** 💰
-_Last updated on 2026-11-30 06:23:07 UTC_
+### 🚨 **Current Bitcoin Price**: **💰 $59,335.00 USD** 💰
+_Last updated on 2026-12-01 01:08:31 UTC_
 
 ---
 
